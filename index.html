@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#050b19">
+  <meta name="description" content="NEURAL CORE — seu ambiente de pensamento.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+  <title>NEURAL CORE</title>
+</head>
+<body>
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark">✳</span><span>NEURAL <b>CORE</b></span></div>
+    <button class="icon-btn" id="historyBtn" aria-label="Histórico">◷</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="status"><span class="status-dot"></span><span id="statusText">SISTEMA PRONTO</span></div>
+      <div class="orb-wrap" id="orbWrap">
+        <div class="orb-halo"></div><div class="orb-ring ring-one"></div><div class="orb-ring ring-two"></div>
+        <canvas id="neuralCanvas" aria-label="Núcleo neural animado"></canvas>
+        <div class="orb-core"></div>
+      </div>
+      <h1>Onde suas ideias<br><em>ganham profundidade.</em></h1>
+      <p class="subtitle">Um ambiente para investigar, aprender e pensar melhor.</p>
+    </section>
+
+    <section class="workspace">
+      <div class="section-label">ESCOLHA UM AMBIENTE</div>
+      <div class="mode-grid">
+        <button class="mode-card active" data-mode="Presença"><span class="mode-icon">◉</span><span><b>Presença</b><small>Converse e explore</small></span></button>
+        <button class="mode-card" data-mode="Investigação"><span class="mode-icon">⌕</span><span><b>Investigação</b><small>Pesquise e compare</small></span></button>
+        <button class="mode-card" data-mode="Pensamento"><span class="mode-icon">⌘</span><span><b>Pensamento</b><small>Conecte ideias</small></span></button>
+        <button class="mode-card" data-mode="Aprendizagem"><span class="mode-icon">⌁</span><span><b>Aprendizagem</b><small>Entenda profundamente</small></span></button>
+      </div>
+    </section>
+
+    <section class="conversation">
+      <div class="section-label">INICIAR SESSÃO <span id="modeLabel">· PRESENÇA</span></div>
+      <div class="chat-log" id="chatLog">
+        <div class="message core-message"><span class="message-tag">NEURAL CORE</span>Estou pronto. Qual ideia, pergunta ou problema vamos explorar?</div>
+      </div>
+      <form id="chatForm">
+        <input id="messageInput" autocomplete="off" placeholder="Comece a pensar em voz alta..." aria-label="Sua mensagem">
+        <button class="send-btn" type="submit" aria-label="Enviar">↑</button>
+      </form>
+      <div class="local-note">PROTÓTIPO 01 · MODO LOCAL</div>
+    </section>
+  </main>
+  <nav class="bottom-nav">
+    <button class="nav-item selected"><span>◉</span> Núcleo</button>
+    <button class="nav-item" id="ideasBtn"><span>⌘</span> Ideias</button>
+    <button class="nav-item" id="focusBtn"><span>◎</span> Foco</button>
+  </nav>
+  <script src="app.js"></script>
+</body>
+</html>
